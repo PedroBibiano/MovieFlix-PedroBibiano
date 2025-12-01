@@ -57,7 +57,6 @@ JWT_EXPIRATION=86400000
 SERVER_PORT=8080
 ```
 
-> ⚠️ **Importante:** Nunca commite o arquivo `.env` em repositórios públicos. Adicione-o ao `.gitignore`.
 
 ---
 
